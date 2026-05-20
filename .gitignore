@@ -1,0 +1,34 @@
+# macOS
+.DS_Store
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Dataset (do not upload)
+codes/dataset/
+codes/dataset/**/*
+*.gz
+*.idx*
+
+# Trained weights / checkpoints (do not upload)
+codes/best_models/
+codes/saved_models/
+*.pickle
+*.ckpt
+*.pt
+*.pth
+*.onnx
+
+# Generated analysis/figures and local experiment artifacts
+codes/analysis_outputs/
+codes/report_figs/
+codes/figs/
+*.npy
+*.npz
+*.log
+
+# Local docs/assets not needed for code repo
+project_1.pdf
